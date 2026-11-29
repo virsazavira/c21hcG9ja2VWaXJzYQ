@@ -12,39 +12,45 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Virsa =====
-[1]Virsa       |13:45:11 | 28-11-2026| login OK @zvirsa | score=3570 rank=2207
-[1]Virsa       |13:45:11 | 28-11-2026| serverTime=2026-11-28T13:45:10.000Z local=2026-11-28T13:45:11.040Z
+[1]Virsa       |13:51:37 | 29-11-2026| login OK @zvirsa | score=3610 rank=2185
+[1]Virsa       |13:51:37 | 29-11-2026| serverTime=2026-11-29T13:51:37.000Z local=2026-11-29T13:51:37.911Z
 --> [1]Virsa menjalankan: Claim Daily
-[1]Virsa       |13:45:12 | 28-11-2026| daily: OK +10 poin score=3580
---> [1]Virsa menjalankan: Auto All Tasks (3 pending)
-[1]Virsa       |13:45:13 | 28-11-2026| [1/3] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/zvirsa/status/2126673363875822128
-[1]Virsa       |13:45:13 | 28-11-2026| delay 10s...
-[1]Virsa       |13:45:34 | 28-11-2026| [2/3] 1d1eb12c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/zvirsa/status/2126673219315472314
-[1]Virsa       |13:45:34 | 28-11-2026| delay 10s...
-[1]Virsa       |13:45:45 | 28-11-2026| [3/3] a0bc0e58 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212662549250170 | proof=https://x.com/zvirsa/status/2126673517967493383
-[1]Virsa       |13:45:45 | 28-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Virsa       |13:45:46 | 28-11-2026| [1/1] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"70909bab-996b-42ee-825a-f40447539566","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2126625492501709 | proof=https://x.com/zvirsa/status/2126673466297839436
+[1]Virsa       |13:51:39 | 29-11-2026| daily: OK +10 poin score=3620
+--> [1]Virsa menjalankan: Auto All Tasks (7 pending)
+[1]Virsa       |13:51:41 | 29-11-2026| [1/7] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/zvirsa/status/2127037397879933316
+[1]Virsa       |13:51:41 | 29-11-2026| delay 10s...
+[1]Virsa       |13:51:53 | 29-11-2026| [2/7] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/zvirsa/status/2127037522925398514
+[1]Virsa       |13:51:53 | 29-11-2026| delay 10s...
+[1]Virsa       |13:52:05 | 29-11-2026| [3/7] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/zvirsa/status/2127037573132577669
+[1]Virsa       |13:52:05 | 29-11-2026| delay 10s...
+[1]Virsa       |13:52:18 | 29-11-2026| [4/7] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/zvirsa/status/2127037503964589745
+[1]Virsa       |13:52:18 | 29-11-2026| delay 10s...
+[1]Virsa       |13:52:30 | 29-11-2026| [5/7] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212702825981277 | proof=https://x.com/zvirsa/status/2127037593991562649
+[1]Virsa       |13:52:30 | 29-11-2026| delay 10s...
+[1]Virsa       |13:52:45 | 29-11-2026| [6/7] 4782e039 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/zvirsa/status/2127037670491858852
+[1]Virsa       |13:52:45 | 29-11-2026| delay 10s...
+[1]Virsa       |13:52:58 | 29-11-2026| [7/7] 87e50581 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/zvirsa/status/2127037827254634757
+[1]Virsa       |13:52:58 | 29-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Virsa       |13:53:01 | 29-11-2026| [1/1] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"2331b263-8a06-49dd-a7ba-abb37435b931","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127028259812774 | proof=https://x.com/zvirsa/status/2127037637529597419
 --> [1]Virsa menjalankan: Watch Anime
-[1]Virsa       |13:45:46 | 28-11-2026| watch: semua video sudah completed
+[1]Virsa       |13:53:02 | 29-11-2026| watch ERROR: watch-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Virsa menjalankan: Read Article
-[1]Virsa       |13:45:47 | 28-11-2026| news: 35/35 artikel selesai dibaca
-[1]Virsa       |13:45:48 | 28-11-2026| mint eligibility: {"userId":"1772623179913342976","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zvirsa","status":"submitted","revision":"0cd5f023-d0a5-420e-9dd9-b54584f731eb","
-[1]Virsa       |13:45:48 | 28-11-2026| news: semua artikel sudah dibaca
+[1]Virsa       |13:53:04 | 29-11-2026| news ERROR: news-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Virsa menjalankan: Quiz Anime
 --> [1]Virsa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Virsa       |13:45:49 | 28-11-2026| music: kedua misi sudah tercapai, stop
-[1]Virsa       |13:45:49 | 28-11-2026| mission music-listens-10: sudah diklaim
-[1]Virsa       |13:45:49 | 28-11-2026| mission music-minutes-30: sudah diklaim
-[1]Virsa       |13:45:49 | 28-11-2026| mission anime-completed-3: sudah diklaim
+[1]Virsa       |13:53:06 | 29-11-2026| music ERROR: music-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Virsa       |13:53:07 | 29-11-2026| mission music-listens-10: sudah diklaim
+[1]Virsa       |13:53:07 | 29-11-2026| mission music-minutes-30: sudah diklaim
+[1]Virsa       |13:53:07 | 29-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Virsa menjalankan: Claim Missions
-[1]Virsa       |13:45:49 | 28-11-2026| mission music-listens-10: sudah diklaim
-[1]Virsa       |13:45:49 | 28-11-2026| mission music-minutes-30: sudah diklaim
-[1]Virsa       |13:45:49 | 28-11-2026| mission anime-completed-3: sudah diklaim
+[1]Virsa       |13:53:07 | 29-11-2026| mission music-listens-10: sudah diklaim
+[1]Virsa       |13:53:07 | 29-11-2026| mission music-minutes-30: sudah diklaim
+[1]Virsa       |13:53:07 | 29-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Virsa menjalankan: Check Eligibility
 
 --- eligibility [1]Virsa ---
-  @zvirsa | score=3570 rank=2207
-  tasks    [###############-----] 8/11
+  @zvirsa | score=3610 rank=2185
+  tasks    [##########----------] 7/14
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +61,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Virsa menjalankan: Read Manga
-[1]Virsa       |13:45:51 | 28-11-2026| manga: 0/13 chapter belum completed
+[1]Virsa       |13:53:09 | 29-11-2026| manga: 0/13 chapter belum completed
 --> [1]Virsa menjalankan: Get Gift
-[1]Virsa       |13:46:01 | 28-11-2026| gift: 3/12 belum diterima
-[1]Virsa       |13:46:01 | 28-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Virsa       |13:46:07 | 28-11-2026| gift room-hologram-projector-20261102: GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
-[1]Virsa       |13:46:10 | 28-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virsa       |13:53:13 | 29-11-2026| gift: 3/12 belum diterima
+[1]Virsa       |13:53:13 | 29-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virsa       |13:53:16 | 29-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virsa       |13:53:18 | 29-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Virsa menjalankan: Setup Profile
-[1]Virsa       |13:46:13 | 28-11-2026| profile: bio="https://x.com/zvirsa" fav=oshi rewardAt=1791707004
-[1]Virsa       |13:46:13 | 28-11-2026| profile: bonus sudah diklaim, skip
+[1]Virsa       |13:53:22 | 29-11-2026| profile: bio="https://x.com/zvirsa" fav=oshi rewardAt=1791707004
+[1]Virsa       |13:53:22 | 29-11-2026| profile: bonus sudah diklaim, skip
 --> [1]Virsa menjalankan: Bind Wallet
-[1]Virsa       |13:46:14 | 28-11-2026| wallet: sudah terikat AdoZb2jz2P... (solana)
+[1]Virsa       |13:53:22 | 29-11-2026| wallet: sudah terikat AdoZb2jz2P... (solana)
 
 == RINGKASAN ==
-- Virsa: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Virsa: daily=claimed | tasks OK 6/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
